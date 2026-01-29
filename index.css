@@ -1,0 +1,71 @@
+*{
+    box-sizing: border-box;
+    max-width:1024px;
+}
+body{
+    font-family:arial,sans-serif;
+    margin:0px;
+    color:#333;
+    width:600px;
+    background : linear-gradient(45deg,white,pink);
+    background-repeat:no-repeat;
+    background-size:600px;
+}
+main{
+    width:80%;
+    padding:20px;
+    margin:auto;
+}
+img{
+    width:50px;
+    border-radius:95%;
+    border:1px solid #38bdf8;
+    box-shadow:0 10px 25px rgba(0,0,0,0.4);
+    overflow:hidden;
+}
+header{
+    background: linear-gradient(135deg,#1f2933,#0f172a);
+    padding:5px;
+    margin:0px;
+    color:#ffffff;
+    width:600px;
+    
+}
+.flex-container{
+    display:flex;
+    gap:60px;
+    flex-direction:row;
+    justify-content:center;
+}
+nav ul{
+    display : flex;
+    list-style: none;
+    gap:5px;
+}
+
+nav ul li a{
+    color: #ffffff;
+    text-decoration: none;
+    text-align:justify;
+    margin: 0 12px;
+    
+}
+section{
+    border-bottom: 1px solid black;
+    margin-bottom:20px; #le section no misy elanelana.
+    padding-bottom: 5px; #le tsipika no misy elanelana.
+}
+table{
+    width:100%;
+    border-collapse: collapse;
+}
+tabel th, table td{
+    padding:10px;
+    border: 1px solid;
+}
+footer{
+    background-color: black;
+    padding:20px;
+    color:white;
+    text-align:center;
+}
